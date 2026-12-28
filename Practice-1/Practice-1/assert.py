@@ -14,4 +14,13 @@
 
 # Example :3
 
+# def calculate_total (items):
+#     return sum(items)
 
+# items = [10,20,30]
+# expected_total = 60
+
+# assert calculate_total(items) == expected_total, "Check the values."
+
+
+ 
